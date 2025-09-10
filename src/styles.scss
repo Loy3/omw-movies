@@ -1,1 +1,37 @@
-/* You can add global styles to this file, and also import other style files */
+  // imports
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+  // imports
+
+  * {
+      font-family: "Montserrat", sans-serif;
+  }
+
+  body {
+      background-color: #19181D;
+      padding: 0;
+       margin: 0;
+  }
+  
+  .wrapper {
+      max-width: 1440px;
+      padding: 100px 0;
+      width: 82%;
+  }
+
+  @media only screen and (max-width:1100px) and (max-width:850px) {
+      .wrapper {
+          width: 84%;
+      }
+  }
+
+  @media only screen and (max-width:850px) and (max-width:650px) {
+      .wrapper {
+          width: 86%;
+      }
+  }
+
+  @media only screen and (max-width:650px) {
+      .wrapper {
+          width: 88%;
+      }
+  }

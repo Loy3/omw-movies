@@ -1,0 +1,12 @@
+<div class="container">
+    @if (movie) {
+    <app-nav></app-nav>
+    <app-header [movie]="movie"></app-header>
+    <app-main [movies]="movies"></app-main>
+    }@else {
+    <div class="loader-wrap">
+        <div class="loader"></div>
+    </div>
+    }
+
+</div>

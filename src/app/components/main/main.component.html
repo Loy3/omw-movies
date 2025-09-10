@@ -1,0 +1,59 @@
+<main>
+    <div class="wrapper">
+        <div class="main-head">
+            <div class="left">
+                <div class="title">
+                    <h3>{{title}}</h3>
+                    @if(cancel){
+                    <button (click)="$event.preventDefault(); handleSearchCancel()" title="cancel search"><img
+                            src="close.png" alt="icon"></button>
+                    }
+                </div>
+
+                <!-- <select class="form-select">
+                    <option value="" disabled selected>By Current Year Month</option>
+                    @for (month of months; track $index) {
+                    <option value={{month}}>{{month}}</option>
+                    }
+                </select>
+
+                <select class="form-select">
+                    <option value="" disabled selected>By Genre</option>
+                    @for (gen of genres; track $index) {
+                    <option value={{gen}}>{{gen}}</option>
+                    }
+                </select> -->
+            </div>
+
+            <form>
+                <input type="text" name="search" placeholder="Search by name" [(ngModel)]="search">
+                <button type="submit" (click)="$event.preventDefault(); handleSearch()" title="Search"><img
+                        src="search.png" alt="icon"></button>
+            </form>
+        </div>
+
+        <div class="main-cards">
+            @for (movie of movies; track $index) {
+                <main-card [movie]="movie" class="main-card"></main-card>
+            <!-- <div class="main-card">
+                @if(movie.Poster !== "N/A"){
+                <img src={{movie.Poster}} alt="">
+                }@else {
+                <img src="default-img.jpg" alt="">
+                }
+                <div class="text">
+                    <h4>{{movie.Title}}</h4>
+                    <div class="card-btm">
+                        <h5>Movie</h5>
+
+                        <div class="year">
+                            <img src="calendar-yellow.png" alt="icon">
+                            <p>{{movie.Year}}</p>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+            }
+        </div>
+    </div>
+</main>

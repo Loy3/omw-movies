@@ -1,0 +1,18 @@
+<div class="main-card">
+    <!-- @if(movie.Poster !== "N/A"){ -->
+    <img src={{movie.Poster}} alt="" (error)="onImageError($event)">
+    <!-- }@else {
+    <img src="default-img.jpg" alt="" >
+    } -->
+    <div class="text">
+        <h4>{{movie.Title}}</h4>
+        <div class="card-btm">
+            <h5>Movie</h5>
+
+            <div class="year">
+                <img src="calendar-yellow.png" alt="icon">
+                <p>{{movie.Year}}</p>
+            </div>
+        </div>
+    </div>
+</div>

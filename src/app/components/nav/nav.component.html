@@ -1,0 +1,22 @@
+<nav>
+    <div class="wrapper">
+        <div class="left">
+            <img src="sticker-white.png" alt="nav img">
+            <div class="text">
+                <h1>Old Man's Works</h1>
+                <p>Movies & Shows</p>
+            </div>
+        </div>
+        <div class="menu">
+            <button (click)="handleNav('open')"><img src="menu.png" alt="menu"></button>
+        </div>
+        <div class="right" id="routes">
+            <a href="" class="active">Home</a>
+            <a href="">Movies</a>
+            <a href="">TV Shows</a>
+            <a href="">Anime</a>
+
+            <button class="close" (click)="handleNav('close')"><img src="close.png" alt="close"></button>
+        </div>
+    </div>
+</nav>

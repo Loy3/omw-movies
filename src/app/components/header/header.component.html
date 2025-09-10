@@ -1,0 +1,33 @@
+<header [ngStyle]="{'background-image': 'url(' + movie.Poster + ')'}">
+    <header>
+        <div class="overlay"></div>
+        <div class="wrapper">
+            <img src={{movie.Poster}} alt="poster">
+            <div class="text">
+                <h1>{{movie.Title}}</h1>
+                <h3>
+                    @for (genre of genres; track $index) {
+                    {{ genre }}
+                    @if (!$last) {
+                    <span>-</span>
+                    }
+                    }
+                </h3>
+                <p>{{movie.Plot}}</p>
+
+                <div class="time-date">
+                    <div class="icon-text">
+                        <img src="clock.png" alt="icon">
+                        <p>{{movie.Runtime}}</p>
+                    </div>
+
+                    <div class="icon-text">
+                        <img src="calendar.png" alt="icon">
+                        <p>{{movie.Released}}</p>
+                    </div>
+                </div>
+
+                <button>Watch Movie</button>
+            </div>
+        </div>
+    </header>

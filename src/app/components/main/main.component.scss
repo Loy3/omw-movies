@@ -1,0 +1,288 @@
+main,
+.main-head,
+.main-head .left,
+.main-head .title,
+.main-head form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* main-head */
+.main-head {
+    border-bottom: 2px solid #fff;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0 1% 30px 1%;
+    width: 100%;
+}
+
+.main-head .left {
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 59%;
+}
+
+.main-head .title {
+    flex-direction: row;
+}
+
+.main-head .title h3 {
+    color: #fff;
+    border-bottom: 2px solid #D50A0A;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 0;
+    padding: 10px;
+    text-align: left;
+}
+
+.main-head .title button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    filter: invert(100%);
+    margin: 0 5px;
+    padding: 5px;
+    outline: none;
+}
+
+.main-head .title img {
+    height: 11px;
+    width: 11px;
+}
+
+.main-head .title button:hover {
+    opacity: 0.6;
+}
+
+.main-head .left select {
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    padding: 0;
+    outline: none;
+}
+
+.main-head .left option {
+    color: #000;
+}
+
+.main-head form {
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 10px;
+    width: 39%;
+}
+
+.main-head form input {
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    padding: 5px 10px;
+    outline: none;
+}
+
+.main-head form input:focus {
+    box-shadow: 0 0 5px 0 rgba($color: #fff, $alpha: 0.6);
+    border-radius: 20px;
+}
+
+
+.main-head form button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    margin: none;
+    padding: 5px;
+    outline: none;
+    text-align: right;
+}
+
+.main-head form button:hover {
+    opacity: 0.5;
+}
+
+.main-head form img {
+    height: 20px;
+    width: 20px;
+}
+
+/* main-head */
+
+/* main-cards */
+.main-cards,
+.main-card .card-btm,
+.main-card .year {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px 1%;
+    padding: 50px 0;
+    width: 98%;
+}
+
+.main-card {
+    color: #fff;
+    letter-spacing: 1px;
+    width: 19%;
+}
+/*
+.main-card img {
+    object-fit: cover;
+    height: 330px;
+    width: 100%;
+}
+
+.main-card .text {
+    margin-top: 5px;
+    width: 98%;
+}
+
+.main-card h4 {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    -webkit-box-orient: vertical;
+
+}
+
+.main-card .card-btm {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 8px;
+    width: 100%;
+}
+
+.main-card .year {
+    flex-direction: row;
+    gap: 5px;
+}
+
+.main-card .year img {
+    height: 18px;
+    width: 18px;
+}
+
+.main-card .year p {
+    color: #FEC326;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.main-card .card-btm h5 {
+    border: 1px solid #fff;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0;
+    padding: 2px 5px;
+    text-align: right;
+}
+
+/* main-cards */
+
+@media only screen and (max-width:1100px) and (min-width:850px) {
+
+
+    /* main-cards */
+
+    .main-card {
+        width: 24%;
+    }
+
+    /* main-cards */
+}
+
+@media only screen and (max-width:850px) and (min-width:650px) {
+
+    /* main-head */
+
+    .main-head .left {
+        width: 49%;
+    }
+
+    .main-head form {
+        width: 49%;
+    }
+
+    /* main-head */
+
+
+    /* main-cards */
+
+    .main-card {
+        width: 32%;
+    }
+/*
+    .main-card img {
+        height: 300px;
+    }
+
+    /* main-cards */
+}
+
+@media only screen and (max-width:650px) {
+
+    /* main-head */
+    .main-head .left {
+        width: 98%;
+    }
+
+    .main-head .left select {
+        width: 100%;
+    }
+
+    .main-head form {
+        margin-top: 20px;
+        gap: 0;
+        width: 98%;
+    }
+
+    .main-head form input {
+        width: 80%;
+    }
+
+    .main-head form button {
+        padding: 5px 0;
+        width: 20%;
+    }
+
+    /* main-head */
+
+
+    /* main-cards */
+    .main-card {
+        color: #fff;
+        letter-spacing: 1px;
+        width: 49%;
+    }
+/*
+    .main-card img {
+        height: 250px;
+    }
+
+    /* main-cards */
+}

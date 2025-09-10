@@ -1,0 +1,168 @@
+nav,
+nav .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px 0;
+    width: 100%;
+    z-index: 10;
+}
+
+nav .wrapper {
+    flex-direction: row;
+    padding: 0;
+}
+
+nav .left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    width: 50%;
+}
+
+nav .left img {
+    height: 60px;
+    width: 60px;
+}
+
+nav .left h1 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin: 0;
+    padding: 0;
+    text-transform: lowercase;
+}
+
+nav .left p {
+    color: #D50A0A;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize;
+}
+
+
+nav .right {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 10px;
+    width: 50%;
+}
+
+nav .right a {
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+}
+
+nav .right .active {
+    border-bottom: 3px solid #D50A0A;
+}
+
+nav .menu,
+nav .close {
+    display: none;
+}
+
+
+@media only screen and (max-width:850px) {
+
+    nav .left {
+        width: 85%;
+    }
+
+    nav .left img {
+        height: 50px;
+        width: 50px;
+    }
+
+    nav .left h1 {
+        font-size: 16px;
+    }
+
+    nav .left p {
+        font-size: 14px;
+    }
+
+    nav .menu {
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+        width: 15%;
+    }
+
+    nav .menu button,
+    nav .close {
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+        margin: 0;
+        padding: 5px;
+        outline: none;
+    }
+
+    nav .menu img {
+        height: 20px;
+        width: 20px;
+    }
+
+    nav .right {
+        background-color: #fff;
+        display: none;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 3vh 5%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 94vh;
+        width: 90%;
+        z-index: 200;
+    }
+
+    nav .right a {
+        color: #000;
+        font-size: 14px;
+        margin: 0;
+        padding: 0;
+        text-align: left;
+    }
+
+    nav .right .active {
+        border-bottom: unset;
+        color: #D50A0A;
+    }
+
+    nav .close {
+        display: flex;
+        position: absolute;
+        top: 3vh;
+        right: 5%;
+    }
+
+    nav .close img {
+        height: 15px;
+        width: 15px;
+    }
+
+}

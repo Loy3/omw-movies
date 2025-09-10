@@ -1,0 +1,130 @@
+/* main-cards */
+.main-cards,
+.main-card .card-btm,
+.main-card .year {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px 1%;
+    padding: 50px 0;
+    width: 98%;
+}
+
+.main-card {
+    color: #fff;
+    letter-spacing: 1px;
+    width: 100%;
+}
+
+.main-card img {
+    object-fit: cover;
+    height: 330px;
+    width: 100%;
+}
+
+.main-card .text {
+    margin-top: 5px;
+    width: 98%;
+}
+
+.main-card h4 {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    -webkit-box-orient: vertical;
+
+}
+
+.main-card .card-btm {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 8px;
+    width: 100%;
+}
+
+.main-card .year {
+    flex-direction: row;
+    gap: 5px;
+}
+
+.main-card .year img {
+    height: 18px;
+    width: 18px;
+}
+
+.main-card .year p {
+    color: #FEC326;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.main-card .card-btm h5 {
+    border: 1px solid #fff;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0;
+    padding: 2px 5px;
+    text-align: right;
+}
+
+/* main-cards */
+
+@media only screen and (max-width:1100px) and (min-width:850px) {
+
+
+    /* main-cards */
+
+    .main-card {
+        width: 100%;
+    }
+
+    /* main-cards */
+}
+
+@media only screen and (max-width:850px) and (min-width:650px) {
+
+    /* main-cards */
+
+    .main-card {
+        width: 100%;
+    }
+
+    .main-card img {
+        height: 300px;
+    }
+
+    /* main-cards */
+}
+
+@media only screen and (max-width:650px) {
+
+    /* main-cards */
+    .main-card {
+        color: #fff;
+        letter-spacing: 1px;
+        width: 100%;
+    }
+
+    .main-card img {
+        height: 250px;
+    }
+
+    /* main-cards */
+}
