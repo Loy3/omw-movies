@@ -34,26 +34,12 @@
 
         <div class="main-cards">
             @for (movie of movies; track $index) {
-                <main-card [movie]="movie" class="main-card"></main-card>
-            <!-- <div class="main-card">
-                @if(movie.Poster !== "N/A"){
-                <img src={{movie.Poster}} alt="">
-                }@else {
-                <img src="default-img.jpg" alt="">
-                }
-                <div class="text">
-                    <h4>{{movie.Title}}</h4>
-                    <div class="card-btm">
-                        <h5>Movie</h5>
-
-                        <div class="year">
-                            <img src="calendar-yellow.png" alt="icon">
-                            <p>{{movie.Year}}</p>
-                        </div>
-                    </div>
-                </div>
-            </div> -->
+            <main-card [movie]="movie" class="main-card"
+                (click)="$event.preventDefault(); handleViewMovie(movie)"></main-card>
             }
         </div>
     </div>
+    @if (movieStatus) {
+    <main-pop-up class="main-pop-up" [movie]="movieToDisplay" [movieStatus]="movieStatus"></main-pop-up>
+    }
 </main>

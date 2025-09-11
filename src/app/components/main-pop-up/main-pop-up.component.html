@@ -1,0 +1,65 @@
+<div class="pop-up">
+    <button class="close" (click)="handleClose()"><img src="close.png" alt=""></button>
+
+    <div class="wrap">
+        @if (movie) {
+        <div class="container">
+            <img src={{movieToDisplay.Poster}} alt="img">
+            <div class="text">
+                <h1>{{movieToDisplay.Title}}</h1>
+                <h3>
+                    @for (genre of genres; track $index) {
+                    {{ genre }}
+                    @if (!$last) {
+                    <span>-</span>
+                    }
+                    }
+                </h3>
+                <p>{{movieToDisplay.Plot}}</p>
+
+                <div class="time-date">
+                    <div class="icon-text">
+                        <img src="clock.png" alt="icon">
+                        <p>{{movieToDisplay.Runtime}}</p>
+                    </div>
+
+                    <div class="icon-text">
+                        <img src="calendar.png" alt="icon">
+                        <p>{{movieToDisplay.Released}}</p>
+                    </div>
+                </div>
+
+                <!-- <p class="list">
+                    <span>Cast:</span> {{movieToDisplay.Actors}}
+                    <br>
+                    <span>Writer(s):</span> {{movieToDisplay.Writer}}
+                    <br>
+                    <span>Country(s):</span> {{movieToDisplay.Country}}
+                    <br>
+                    <span>Director(s):</span> {{movieToDisplay.Director}}
+                    Released
+                    Runtime
+                </p> -->
+
+                <div class="list">
+                    <p>
+                        <span>Cast:</span> {{movieToDisplay.Actors}}
+                        <br>
+                        <span>Writer(s):</span> {{movieToDisplay.Writer}}
+                    </p>
+                    <p>
+                        <span>Country(s):</span> {{movieToDisplay.Country}}
+                        <br>
+                        <span>Director(s):</span> {{movieToDisplay.Director}}
+                    </p>
+                </div>
+
+            </div>
+        </div>
+        }@else {
+        <div class="loader-wrap">
+            <div class="loader"></div>
+        </div>
+        }
+    </div>
+</div>

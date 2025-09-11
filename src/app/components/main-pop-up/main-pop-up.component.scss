@@ -1,0 +1,158 @@
+/* pop-up */
+.pop-up,
+.pop-up .wrap,
+.pop-up .container,
+.pop-up .text .list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pop-up {
+    background-color: rgba($color: #000000, $alpha: 0.6);
+    height: 100%;
+    width: 100%;
+}
+
+.pop-up .close {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    filter: invert(100%);
+    margin: 0;
+    padding: 5px;
+    outline: none;
+
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+
+.pop-up .close img {
+    height: 15px;
+    width: 15px;
+}
+
+.pop-up .close:hover {
+    opacity: 0.5;
+}
+
+.pop-up .wrap {
+    background-color: #19181D;
+    box-shadow: 0 0 5px 0 rgba($color: #fff, $alpha: 0.7);
+
+    padding: 30px 0;
+    max-width: 1220px;
+    // height: 80vh;
+    width: 75%;
+}
+
+.pop-up .container {
+    flex-direction: row;
+    justify-content: space-between;
+    height: 90%;
+    width: 90%;
+}
+
+.pop-up img {
+    width: 30%;
+}
+
+.pop-up .text {
+    color: #fff;
+    letter-spacing: 1px;
+    width: 65%;
+}
+
+.pop-up .text h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0;
+    padding: 0;
+}
+
+
+.pop-up .text h3 {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    padding: 0;
+}
+
+.pop-up .text h3 span {
+    color: #FEC326;
+    margin: 0 5px;
+}
+
+.pop-up .text p {
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+    padding: 20px 0;
+}
+
+.pop-up .text .list {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.pop-up .text .list p{
+width: 49%;
+}
+
+.pop-up .text p span {
+    color: #FEC326;
+}
+
+.pop-up .time-date,
+.pop-up .icon-text {
+    display: flex;
+    flex-direction: row;
+}
+
+.pop-up .icon-text {
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.pop-up .icon-text img {
+    margin-right: 10px;
+    height: 20px;
+    width: 20px;
+}
+
+.pop-up .icon-text p {
+    padding: 0;
+    width: auto;
+}
+
+/* pop-up */
+
+
+.loader-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.loader {
+    width: 50px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background:
+        radial-gradient(farthest-side, #fff 94%, #0000) top/8px 8px no-repeat,
+        conic-gradient(#0000 30%, #fff);
+    -webkit-mask: radial-gradient(farthest-side, #0000 calc(100% - 8px), #000 0);
+    animation: l13 1s infinite linear;
+}
+
+@keyframes l13 {
+    100% {
+        transform: rotate(1turn)
+    }
+}

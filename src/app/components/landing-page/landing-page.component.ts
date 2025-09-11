@@ -26,7 +26,7 @@ export class LandingPageComponent {
     this.moviesService.getMovies().subscribe((data: any) => {
       this.movies = [...data.Search];
 
-      this.moviesService.getAMovies(data.Search[0].Title).subscribe((data: any) => {
+      this.moviesService.getAMovie(data.Search[0].Title).subscribe((data: any) => {
         this.movie = data;
       },
         (error: any) => {

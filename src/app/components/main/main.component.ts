@@ -4,15 +4,19 @@ import { FormsModule } from '@angular/forms';
 import { HttpClientModule, HttpClient } from '@angular/common/http';
 import { MoviesService } from '../../service/movies.service';
 import { MainCardComponent } from "../main-card/main-card.component";
+import { MainPopUpComponent } from "../main-pop-up/main-pop-up.component";
 
 @Component({
   selector: 'app-main',
-  imports: [CommonModule, FormsModule, HttpClientModule, MainCardComponent],
+  imports: [CommonModule, FormsModule, HttpClientModule, MainCardComponent, MainPopUpComponent],
   templateUrl: './main.component.html',
   styleUrl: './main.component.scss'
 })
 export class MainComponent {
   @Input() movies: any[] = [];
+
+  movieToDisplay: any;
+  movieStatus: boolean = false;
 
   months: string[] = [
     "January", "February", "March", "April", "May", "June", "July",
@@ -45,7 +49,7 @@ export class MainComponent {
         this.title = "Results for: " + this.search;
         this.movies = [...data];
         // console.log(data);
-        
+
       }
       this.cancel = true;
 
@@ -67,6 +71,11 @@ export class MainComponent {
         alert(error.message);
       }
     );
+  }
+
+  handleViewMovie(mv: any) {
+    this.movieToDisplay = mv;
+    this.movieStatus = true;
   }
 
 }

@@ -18,7 +18,7 @@ export class MoviesService {
     return this.http.get(endpoint).pipe(catchError(this.handleErrors));
   }
 
-  getAMovies(movie: any) {
+  getAMovie(movie: any) {
     const endpoint = this.url + "?apikey=" + environment.API_KEY + "&t=" + movie
     return this.http.get(endpoint).pipe(catchError(this.handleErrors));
   }

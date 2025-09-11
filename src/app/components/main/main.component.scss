@@ -135,9 +135,11 @@ main,
 
 .main-card {
     color: #fff;
+    cursor: pointer;
     letter-spacing: 1px;
     width: 19%;
 }
+
 /*
 .main-card img {
     object-fit: cover;
@@ -236,7 +238,8 @@ main,
     .main-card {
         width: 32%;
     }
-/*
+
+    /*
     .main-card img {
         height: 300px;
     }
@@ -279,10 +282,24 @@ main,
         letter-spacing: 1px;
         width: 49%;
     }
-/*
+
+    /*
     .main-card img {
         height: 250px;
     }
 
     /* main-cards */
 }
+
+/* pop-up */
+.main-pop-up {
+    // background-color: rgba($color: #000000, $alpha: 0.6);
+
+    position: fixed;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    z-index: 99;
+}
+
+/* pop-up */
