@@ -6,10 +6,11 @@ import { HttpClientModule, HttpClient } from '@angular/common/http';
 import { NavComponent } from '../nav/nav.component';
 import { HeaderComponent } from '../header/header.component';
 import { MainComponent } from "../main/main.component";
+import { FooterComponent } from "../footer/footer.component";
 
 @Component({
   selector: 'landing-page',
-  imports: [HttpClientModule, NavComponent, HeaderComponent, MainComponent],
+  imports: [HttpClientModule, NavComponent, HeaderComponent, MainComponent, FooterComponent],
   templateUrl: './landing-page.component.html',
   styleUrl: './landing-page.component.scss'
 })
