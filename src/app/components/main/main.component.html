@@ -38,7 +38,13 @@
                 (click)="$event.preventDefault(); handleViewMovie(movie)"></main-card>
             }
         </div>
+
+        <div class="main-break">
+            <div class="line"></div>
+            <button>TV Series</button>
+        </div>
     </div>
+
     @if (movieStatus) {
     <main-pop-up class="main-pop-up" [movie]="movieToDisplay" [movieStatus]="movieStatus"></main-pop-up>
     }

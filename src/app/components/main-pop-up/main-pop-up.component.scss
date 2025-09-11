@@ -49,6 +49,7 @@
 
 .pop-up .container {
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: space-between;
     height: 90%;
     width: 90%;
@@ -95,11 +96,12 @@
     flex-direction: row;
     align-items: flex-start;
     justify-content: space-between;
+    flex-wrap: wrap;
     font-size: 13px;
 }
 
-.pop-up .text .list p{
-width: 49%;
+.pop-up .text .list p {
+    width: 49%;
 }
 
 .pop-up .text p span {
@@ -130,6 +132,85 @@ width: 49%;
 }
 
 /* pop-up */
+
+@media only screen and (max-width:1100px) and (min-width:850px) {
+
+    .pop-up .wrap {
+        width: 85%;
+    }
+
+    /* pop-up */
+}
+
+@media only screen and (max-width:850px) and (min-width:650px) {
+
+    .pop-up .wrap {
+        width: 85%;
+    }
+
+    .pop-up img {
+        width: 40%;
+    }
+
+    .pop-up .text {
+        margin-top: 40px;
+        width: 100%;
+    }
+
+    .pop-up .text h1 {
+        font-size: 24px;
+        font-weight: 700;
+    }
+}
+
+@media only screen and (max-width:650px) {
+
+    .pop-up{
+        padding: 30px 0;
+        overflow: scroll;
+    }
+
+    .pop-up .wrap {
+        // overflow: scroll;
+        width: 90%;
+    }
+
+    .pop-up img {
+        width: 100%;
+    }
+
+    .pop-up .text {
+        margin-top: 30px;
+        width: 100%;
+    }
+
+    .pop-up .text h1 {
+        font-size: 18px;
+        font-weight: 700;
+    }
+
+
+    .pop-up .text h3 {
+        font-size: 13px;
+        font-weight: 400;
+    }
+
+    .pop-up .text p {
+        font-size: 13px;
+        padding: 5px 0;
+    }
+
+    .pop-up .text .list {}
+
+    .pop-up .text .list p {
+        width: 100%;
+    }
+
+    .pop-up .icon-text img {
+        height: 15px;
+        width: 15px;
+    }
+}
 
 
 .loader-wrap {

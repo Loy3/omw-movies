@@ -104,6 +104,10 @@ header button {
     outline: none;
 }
 
+header button:hover{
+    opacity: 0.6;
+}
+
 
 
 @media only screen and (max-width:1100px) and (min-width:850px) {

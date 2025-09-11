@@ -206,6 +206,39 @@ main,
 
 /* main-cards */
 
+/* main-break */
+.main-break {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-direction: row;
+    width: 100%;
+}
+
+.main-break .line {
+    border: 1px solid #fff;
+    flex: 1;
+}
+
+.main-break button {
+    background-color: #D50A0A;
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 13px 45px;
+    outline: none;
+}
+
+.main-break button:hover{
+    opacity: 0.6;
+}
+
+/* main-break */
+
 @media only screen and (max-width:1100px) and (min-width:850px) {
 
 
